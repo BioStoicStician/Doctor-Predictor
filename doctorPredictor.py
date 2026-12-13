@@ -87,9 +87,9 @@ class guiML(Frame):
         self.timeCount = dict()
         self.classifiers = {self.parkinsonForestClassifier: 'RandomForestClassifier', self.ParkinsonLinearClassifier: 'LinearDiscriminantAnalysis', self.ParkinsonGbClassifier: 'GaussianNB', self.ParkinsonExtraTreeClassifier: 'ExtraTreesClassifier'}
 
-        self.FILE = 'C:/Users/AA/Desktop/Doctor Peredictor/DataFile/'
-        self.KEYS = 'C:/Users/AA/Desktop/Doctor Peredictor/DataFile/keys.txt'
-        self.APP_DATABASE_URL = 'https://ecg-1-e1a65.firebaseio.com/'
+        self.FILE = ''
+        self.KEYS = ''
+        self.APP_DATABASE_URL = ''
 
         #addins
 
